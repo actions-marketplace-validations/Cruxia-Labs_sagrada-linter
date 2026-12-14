@@ -5,8 +5,10 @@ A linter for the belief state of agent instruction files (`CLAUDE.md`, `AGENTS.m
 in one commit and are back in the file today.
 
 [![CI](https://github.com/Cruxia-Labs/sagrada-linter/actions/workflows/ci.yml/badge.svg)](https://github.com/Cruxia-Labs/sagrada-linter/actions)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/Cruxia-Labs/sagrada-linter/blob/main/LICENSE)
-[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen)](#pre-commit)
+[![PyPI](https://img.shields.io/badge/PyPI-sagrada--linter_0.2.1-EB0F10?style=flat-square)](https://pypi.org/project/sagrada-linter/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-111111?style=flat-square)](https://github.com/Cruxia-Labs/sagrada-linter/blob/main/LICENSE)
+[![Telemetry: Zero](https://img.shields.io/badge/Telemetry-Zero_Egress-111111?style=flat-square)](#what-it-does-and-what-it-doesnt)
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-111111?style=flat-square)](#pre-commit)
 
 ```console
 $ git clone https://github.com/Cruxia-Labs/sagrada-specimen && cd sagrada-specimen
@@ -225,3 +227,5 @@ Apache-2.0 © 2026 Cruxia (including the patent grant). Contributions welcome �
 re-assert rules they were told to drop. The linter catches the deterministic version of that —
 and nothing fuzzier — and emits a receipt so the catch is something a stranger can re-verify,
 not something you take on trust. → [Cruxia-Labs](https://github.com/Cruxia-Labs)*
+
+**Cruxia-Labs Ecosystem:** [`cruxia`](https://github.com/Cruxia-Labs/cruxia) · [`onesesh`](https://github.com/Cruxia-Labs/onesesh) · [`collexiv-capsules`](https://github.com/Cruxia-Labs/collexiv-capsules) · [`er1-spec`](https://github.com/Cruxia-Labs/er1-spec) · [`sagrada-distill`](https://github.com/Cruxia-Labs/sagrada-distill) · [`sagrada-mcp`](https://github.com/Cruxia-Labs/sagrada-mcp) · [`campanile`](https://github.com/Cruxia-Labs/campanile) · [`buto`](https://github.com/Cruxia-Labs/buto)

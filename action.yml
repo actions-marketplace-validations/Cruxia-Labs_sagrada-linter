@@ -3,7 +3,7 @@ description: "Catch zombie beliefs — dead rules re-added to your .cursorrules 
 author: "Cruxia"
 branding:
   icon: "shield"
-  color: "yellow"
+  color: "red"
 
 inputs:
   paths:
