@@ -1,6 +1,6 @@
 name: "Sagrada Linter"
-description: "Catch zombie beliefs — dead rules re-added to your .cursorrules / CLAUDE.md / AGENTS.md — and attach a verifiable ER1 receipt."
-author: "Cruxia"
+description: "Catch zombie beliefs — dead rules re-added to .cursorrules, CLAUDE.md, or AGENTS.md — and attach a signed ER1 receipt."
+author: "Cruxia-Labs"
 branding:
   icon: "shield"
   color: "red"
